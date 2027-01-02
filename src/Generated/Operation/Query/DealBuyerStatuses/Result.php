@@ -12,9 +12,11 @@ namespace WhiteMarket\Sdk\Generated\Operation\Query\DealBuyerStatuses;
 final class Result
 {
     public function __construct(
+        public readonly ?int $cancelByBuyerNeedWait,
         public readonly \WhiteMarket\Sdk\Generated\Enum\MarketDealCancelReason|\WhiteMarket\Sdk\Models\UnknownEnumValue|null $cancelReason,
         public readonly ?string $customId,
         public readonly string $id,
+        public readonly bool $isCancelByBuyerSupported,
         public readonly ?bool $isTradeProtected,
         public readonly ?\DateTimeImmutable $settlementTimeAt,
         public readonly \WhiteMarket\Sdk\Generated\Enum\MarketDealStatus|\WhiteMarket\Sdk\Models\UnknownEnumValue $status,
@@ -30,9 +32,11 @@ final class Result
         $data = \WhiteMarket\Sdk\GraphQL\Decode::object($value, $path);
 
         return new self(
+            cancelByBuyerNeedWait: \WhiteMarket\Sdk\GraphQL\Decode::field($data, 'cancelByBuyerNeedWait', $path, \WhiteMarket\Sdk\GraphQL\Decode::nullableOf(\WhiteMarket\Sdk\GraphQL\Decode::int(...))),
             cancelReason: \WhiteMarket\Sdk\GraphQL\Decode::field($data, 'cancelReason', $path, \WhiteMarket\Sdk\GraphQL\Decode::nullableOf(\WhiteMarket\Sdk\GraphQL\Decode::enumOf(\WhiteMarket\Sdk\Generated\Enum\MarketDealCancelReason::class))),
             customId: \WhiteMarket\Sdk\GraphQL\Decode::field($data, 'customId', $path, \WhiteMarket\Sdk\GraphQL\Decode::nullableOf(\WhiteMarket\Sdk\GraphQL\Decode::string(...))),
             id: \WhiteMarket\Sdk\GraphQL\Decode::field($data, 'id', $path, \WhiteMarket\Sdk\GraphQL\Decode::string(...)),
+            isCancelByBuyerSupported: \WhiteMarket\Sdk\GraphQL\Decode::field($data, 'isCancelByBuyerSupported', $path, \WhiteMarket\Sdk\GraphQL\Decode::bool(...)),
             isTradeProtected: \WhiteMarket\Sdk\GraphQL\Decode::field($data, 'isTradeProtected', $path, \WhiteMarket\Sdk\GraphQL\Decode::nullableOf(\WhiteMarket\Sdk\GraphQL\Decode::bool(...))),
             settlementTimeAt: \WhiteMarket\Sdk\GraphQL\Decode::field($data, 'settlementTimeAt', $path, \WhiteMarket\Sdk\GraphQL\Decode::nullableOf(\WhiteMarket\Sdk\GraphQL\Decode::dateTime(...))),
             status: \WhiteMarket\Sdk\GraphQL\Decode::field($data, 'status', $path, \WhiteMarket\Sdk\GraphQL\Decode::enumOf(\WhiteMarket\Sdk\Generated\Enum\MarketDealStatus::class)),

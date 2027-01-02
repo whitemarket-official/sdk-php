@@ -12,6 +12,7 @@ namespace WhiteMarket\Sdk\Generated\Fragment;
 final class MarketProductFields
 {
     public function __construct(
+        public readonly string $cleanSlug,
         public readonly \DateTimeImmutable $createdAt,
         public readonly string $daysOnMarket,
         public readonly \WhiteMarket\Sdk\Generated\Enum\DeliveryPromise|\WhiteMarket\Sdk\Models\UnknownEnumValue $deliveryPromise,
@@ -35,6 +36,7 @@ final class MarketProductFields
         $data = \WhiteMarket\Sdk\GraphQL\Decode::object($value, $path);
 
         return new self(
+            cleanSlug: \WhiteMarket\Sdk\GraphQL\Decode::field($data, 'cleanSlug', $path, \WhiteMarket\Sdk\GraphQL\Decode::string(...)),
             createdAt: \WhiteMarket\Sdk\GraphQL\Decode::field($data, 'createdAt', $path, \WhiteMarket\Sdk\GraphQL\Decode::dateTime(...)),
             daysOnMarket: \WhiteMarket\Sdk\GraphQL\Decode::field($data, 'daysOnMarket', $path, \WhiteMarket\Sdk\GraphQL\Decode::string(...)),
             deliveryPromise: \WhiteMarket\Sdk\GraphQL\Decode::field($data, 'deliveryPromise', $path, \WhiteMarket\Sdk\GraphQL\Decode::enumOf(\WhiteMarket\Sdk\Generated\Enum\DeliveryPromise::class)),

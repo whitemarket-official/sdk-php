@@ -52,6 +52,7 @@ final class OrderNew
           nameHash
           phase
           quantity
+          quantityExchanged
           quantityFailed
           quantityProgress
           quantitySuccess

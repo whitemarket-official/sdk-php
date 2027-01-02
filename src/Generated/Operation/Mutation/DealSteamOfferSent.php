@@ -246,6 +246,7 @@ final class DealSteamOfferSent
         }
 
         fragment MarketProductFields on MarketProduct {
+          cleanSlug
           createdAt
           daysOnMarket
           deliveryPromise

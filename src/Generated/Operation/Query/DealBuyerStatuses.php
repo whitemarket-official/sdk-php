@@ -18,9 +18,11 @@ final class DealBuyerStatuses
     public const DOCUMENT = <<<'GRAPHQL'
         query DealBuyerStatuses($ids: [String!]!) {
           deal_buyer_statuses(ids: $ids) {
+            cancelByBuyerNeedWait
             cancelReason
             customId
             id
+            isCancelByBuyerSupported
             isTradeProtected
             settlementTimeAt
             status

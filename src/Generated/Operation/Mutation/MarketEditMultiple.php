@@ -172,6 +172,7 @@ final class MarketEditMultiple
         }
 
         fragment MarketProductFields on MarketProduct {
+          cleanSlug
           createdAt
           daysOnMarket
           deliveryPromise
