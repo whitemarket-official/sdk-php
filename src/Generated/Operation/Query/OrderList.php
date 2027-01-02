@@ -233,6 +233,7 @@ final class OrderList
         }
 
         fragment MarketProductFields on MarketProduct {
+          cleanSlug
           createdAt
           daysOnMarket
           deliveryPromise

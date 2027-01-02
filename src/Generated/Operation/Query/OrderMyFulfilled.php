@@ -56,6 +56,7 @@ final class OrderMyFulfilled
           nameHash
           phase
           quantity
+          quantityExchanged
           quantityFailed
           quantityProgress
           quantitySuccess

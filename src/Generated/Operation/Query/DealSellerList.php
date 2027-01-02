@@ -246,6 +246,7 @@ final class DealSellerList
         }
 
         fragment MarketProductFields on MarketProduct {
+          cleanSlug
           createdAt
           daysOnMarket
           deliveryPromise

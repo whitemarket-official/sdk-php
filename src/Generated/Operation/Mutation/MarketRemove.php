@@ -221,6 +221,7 @@ final class MarketRemove
         }
 
         fragment MarketProductFields on MarketProduct {
+          cleanSlug
           createdAt
           daysOnMarket
           deliveryPromise

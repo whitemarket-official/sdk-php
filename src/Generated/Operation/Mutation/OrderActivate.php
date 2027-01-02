@@ -44,6 +44,7 @@ final class OrderActivate
           nameHash
           phase
           quantity
+          quantityExchanged
           quantityFailed
           quantityProgress
           quantitySuccess
